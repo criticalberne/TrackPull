@@ -365,7 +365,7 @@ const STROKE_MEASUREMENT_FIELDS = `
   clubSpeed ballSpeed smashFactor attackAngle clubPath faceAngle
   faceToPath swingDirection swingPlane dynamicLoft spinRate spinAxis spinLoft
   launchAngle launchDirection carry total carrySide totalSide
-  maxHeight landingAngle hangTime
+  maxHeight landingAngle hangTime impactOffset impactHeight
 `;
 
 const SCORECARD_SHOT_MEASUREMENT_FIELDS = `
