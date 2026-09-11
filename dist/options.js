@@ -596,7 +596,7 @@ Skip obvious mishits when picking the highlights. Keep it brief and encouraging.
       FETCH_ACTIVITIES_QUERY = `
   query GetPlayerActivities($skip: Int!, $take: Int!) {
     me {
-      activities(kinds: [COURSE_PLAY, MAP_MY_BAG], skip: $skip, take: $take) {
+      activities(kinds: [COURSE_PLAY, MAP_MY_BAG, VIRTUAL_RANGE, SHOT_ANALYSIS, COMBINE_TEST, VIRTUAL_GOLF, FIND_MY_DISTANCE], skip: $skip, take: $take) {
         totalCount
         pageInfo {
           hasNextPage
@@ -773,10 +773,10 @@ Skip obvious mishits when picking the highlights. Keep it brief and encouraging.
         id time strokeCount strokes { ${STROKE_FIELDS} }
       }
       ... on VirtualRangeSessionActivity {
-        id time strokeCount strokes { ${STROKE_FIELDS} }
+        id time strokes { ${STROKE_FIELDS} }
       }
       ... on ShotAnalysisSessionActivity {
-        id time strokeCount strokes { ${STROKE_FIELDS} }
+        id time strokes { ${STROKE_FIELDS} }
       }
       ... on CombineTestActivity {
         id time strokes { ${STROKE_FIELDS} }
